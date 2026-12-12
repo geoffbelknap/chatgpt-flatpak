@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "app_id": "com.openai.ChatGPT",
+  "source_repository": "https://github.com/geoffbelknap/chatgpt-flatpak",
+  "source_commit": "81b94277f0a4d3cc276765f30ed5eeafc8aa1b27",
+  "workflow_run": "https://github.com/geoffbelknap/chatgpt-flatpak/actions/runs/48939732809",
+  "manifest_sha256": "cb5c731e4f53f03be4dae214a3f940d752ce58193e4194e8fdc6121b0587696f",
+  "flatpak_commits": {
+    "x86_64": "541a873fb4db6ffd4971c190426abdbb44eee6ffc73bdc9492d2deb24dd0b153",
+    "aarch64": "05a0a56af220a641e65d096abfa63e037605449d26f2c6480150330c52ae67c7"
+  },
+  "signing_fingerprint": "7E69D33E8B62E2A60B88E5FDB3B0349696F30CF1",
+  "upstream_packages": [
+    {
+      "architectures": [
+        "x86_64"
+      ],
+      "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1209.22210_amd64.deb",
+      "size": 532266242,
+      "sha256": "80ed3f1ca4cc4f3e7cc7d8c47bc3ecf834bce2e66a7dae156710153631c287ba"
+    },
+    {
+      "architectures": [
+        "aarch64"
+      ],
+      "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1209.22210_arm64.deb",
+      "size": 515210782,
+      "sha256": "e752bb239787c772c6dc896a33de677618c74500ae0b1dafe6b633c3d628d25c"
+    }
+  ]
+}
